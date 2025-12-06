@@ -2,7 +2,7 @@
 ### _Minecraft 1.8.9 Client‑Side Chat Rendering Engine_
 
 This page serves as the **single, unified, technical wiki document** for the entire MegaMessage MiniMessage Engine.  
-It is designed to be **AI-ingestible**, meaning another AI can directly use this as a specification to implement MegaMessage.
+It does have an API, meaning another mod can directly use this as a library to implement MegaMessage into their own modification.
 
 ---
 
